@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">روزنگار</string>
+    <string name="app_tagline">مدیریت هوشمند زمان و پروژه‌ها</string>
+    <string name="creator_credit">طراحی و توسعه: ابراهیم غلامزاده جفره • Ebrahim Gholamzadeh Jofreh</string>
+    <string name="nav_home">خانه</string>
+    <string name="nav_tasks">وظایف</string>
+    <string name="nav_calendar">تقویم</string>
+    <string name="nav_projects">پروژه‌ها</string>
+    <string name="nav_profile">پروفایل</string>
+    <string name="quick_add_task">ثبت سریع وظیفه</string>
+    <string name="notifications_title">اعلان‌ها</string>
+    <string name="confirm_delete">تأیید حذف</string>
+    <string name="cancel">انصراف</string>
+    <string name="delete">حذف</string>
+    <string name="save">ذخیره</string>
+    <string name="close">بستن</string>
+</resources>

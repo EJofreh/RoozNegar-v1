@@ -1,0 +1,6 @@
+{
+  "name": "روزنگار",
+  "description": "اپلیکیشن مدیریت هوشمند زمان، وظایف، پروژه‌ها، تقویم شمسی و دستیار هوشمند",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
